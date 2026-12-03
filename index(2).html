@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Ofertas de carros e motos de leilão com preços abaixo da tabela FIPE. Consulte condições e disponibilidade.">
+<title>Leilão Prime | Carros e Motos</title>
+<style>
+:root{--navy:#101a2c;--navy2:#182840;--gold:#f5b728;--gold2:#ffd36b;--ink:#182133;--muted:#687386;--bg:#f4f6f9;--white:#fff;--green:#18a058}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}a{text-decoration:none;color:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{background:var(--navy);color:white;position:sticky;top:0;z-index:10;box-shadow:0 5px 20px #101a2c22}.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.logo{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.25rem;letter-spacing:-.5px}.logo-mark{display:grid;place-items:center;background:var(--gold);color:var(--navy);width:38px;height:38px;border-radius:11px;font-weight:1000}.logo span:last-child{color:var(--gold)}nav{display:flex;align-items:center;gap:26px;font-size:.94rem;color:#dbe2ee}nav a:hover{color:var(--gold)}.nav-cta{background:var(--gold);color:var(--navy);padding:12px 17px;border-radius:10px;font-weight:800}
+.hero{background:radial-gradient(ellipse at 80% 20%,#314a69 0,transparent 40%),linear-gradient(120deg,#101a2c,#1c304a);color:white;padding:76px 0 66px;overflow:hidden}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:38px}.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--gold2);font-size:.78rem;font-weight:900;letter-spacing:1.5px;text-transform:uppercase}.dot{width:8px;height:8px;background:var(--gold);border-radius:50%}h1{font-size:clamp(2.4rem,5.2vw,4.7rem);line-height:1.02;letter-spacing:-2.5px;margin:18px 0}h1 em{font-style:normal;color:var(--gold)}.hero p{color:#c7d1df;line-height:1.7;font-size:1.05rem;max-width:570px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-flex;justify-content:center;align-items:center;gap:9px;border:0;border-radius:11px;padding:14px 20px;font-weight:850;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px)}.btn-gold{background:var(--gold);color:var(--navy)}.btn-outline{border:1px solid #ffffff55;color:white;background:#ffffff08}.hero-art{position:relative;min-height:280px;display:grid;place-items:center}.hero-car{font-size:clamp(7rem,17vw,14rem);filter:drop-shadow(0 20px 16px #0007);transform:rotate(-7deg)}.float-card{position:absolute;background:white;color:var(--ink);padding:15px 18px;border-radius:14px;box-shadow:0 15px 40px #0003}.float-card strong{display:block;font-size:1.4rem;color:#117c4b}.float-card small{color:var(--muted)}.float-card.one{left:0;bottom:18px}.float-card.two{right:0;top:20px}
+.trust{background:white;border-bottom:1px solid #e8ebf0}.trust-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding:22px 0}.trust-item{display:flex;align-items:center;justify-content:center;gap:12px;font-size:.9rem;font-weight:750}.trust-icon{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;background:#fff3d2;font-size:1.2rem}
+section{padding:70px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:27px}.section-head h2{font-size:clamp(1.8rem,3.5vw,2.7rem);letter-spacing:-1.2px;margin:10px 0}.section-head p{color:var(--muted);margin:0;line-height:1.6}.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.filter{border:1px solid #dfe4ec;background:white;color:#536074;padding:10px 16px;border-radius:999px;font-weight:750;cursor:pointer}.filter.active,.filter:hover{background:var(--navy);color:white;border-color:var(--navy)}.search{display:flex;gap:10px;margin-bottom:25px}.search input{flex:1;min-width:0;border:1px solid #dfe4ec;background:white;border-radius:12px;padding:14px 16px;font:inherit;outline:none}.search input:focus{border-color:#9aa9be;box-shadow:0 0 0 3px #dfe7f3}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.vehicle{background:white;border:1px solid #e9edf3;border-radius:18px;overflow:hidden;box-shadow:0 8px 25px #15233a08;transition:.2s}.vehicle:hover{transform:translateY(-4px);box-shadow:0 16px 35px #15233a14}.vehicle-img{height:190px;display:grid;place-items:center;position:relative;background:linear-gradient(135deg,#e9eef5,#d7e0eb);font-size:6.5rem}.vehicle:nth-child(3n+2) .vehicle-img{background:linear-gradient(135deg,#f7ead0,#e8d6b2)}.vehicle:nth-child(3n) .vehicle-img{background:linear-gradient(135deg,#e6eee8,#cddfd4)}.tag{position:absolute;left:14px;top:14px;background:var(--gold);color:#30230a;font-size:.72rem;font-weight:900;padding:7px 10px;border-radius:7px}.type-tag{position:absolute;right:14px;top:14px;background:#ffffffd9;color:#344054;font-size:.7rem;font-weight:850;padding:7px 10px;border-radius:7px}.vehicle-body{padding:18px}.vehicle-title{font-size:1.1rem;font-weight:900;margin:0 0 6px}.vehicle-meta{font-size:.82rem;color:var(--muted);margin-bottom:15px}.price-row{display:flex;align-items:end;justify-content:space-between;gap:8px}.price{font-size:1.55rem;font-weight:950;letter-spacing:-.7px}.fipe{font-size:.8rem;color:var(--muted);text-decoration:line-through}.discount{display:inline-block;background:#e7f7ee;color:#147846;font-size:.75rem;font-weight:900;padding:6px 8px;border-radius:7px;margin-top:9px}.vehicle .btn{width:100%;margin-top:16px;padding:12px}.empty{grid-column:1/-1;text-align:center;background:white;padding:35px;border-radius:16px;color:var(--muted)}
+.how{background:#fff}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.step{padding:24px;border:1px solid #e8edf3;border-radius:16px}.step-num{width:42px;height:42px;background:var(--navy);color:var(--gold);border-radius:12px;display:grid;place-items:center;font-weight:950}.step h3{margin:17px 0 8px}.step p{color:var(--muted);line-height:1.65;margin:0}
+.cta{background:var(--gold);padding:46px 0}.cta-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.cta h2{font-size:clamp(1.8rem,3.5vw,2.8rem);letter-spacing:-1px;margin:0 0 8px}.cta p{margin:0;color:#5e4717}.btn-dark{background:var(--navy);color:white}
+footer{background:var(--navy);color:#dbe2ee;padding:40px 0 22px}.footer-top{display:flex;justify-content:space-between;gap:30px;align-items:start;padding-bottom:30px}.footer-about{max-width:440px;color:#aebbd0;line-height:1.7;font-size:.9rem}.footer-links{display:flex;gap:18px;flex-wrap:wrap;font-size:.9rem}.fineprint{border-top:1px solid #ffffff20;padding-top:18px;color:#92a1b8;font-size:.75rem;line-height:1.6}.wa-float[hidden]{display:none}.vehicle .btn[aria-disabled="true"],#contactBtn[aria-disabled="true"]{opacity:.72;cursor:not-allowed}.wa-float{position:fixed;right:20px;bottom:20px;width:58px;height:58px;background:#20c66b;color:white;border-radius:50%;display:grid;place-items:center;font-size:1.7rem;box-shadow:0 8px 25px #0003;z-index:20}
+@media(max-width:850px){nav{gap:13px}nav a:not(.nav-cta){display:none}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:220px}.hero-car{font-size:10rem}.cards{grid-template-columns:repeat(2,1fr)}.section-head{align-items:start;flex-direction:column}.trust-grid{gap:10px}.trust-item{font-size:.8rem}}
+@media(max-width:560px){.nav{height:66px}.logo{font-size:1.05rem}.nav-cta{padding:10px 12px;font-size:.8rem}.hero{padding:55px 0 42px}h1{letter-spacing:-1.5px}.hero-art{min-height:180px}.hero-car{font-size:8rem}.float-card{padding:10px 12px}.float-card strong{font-size:1.1rem}.trust-grid{grid-template-columns:1fr;padding:15px 0}.trust-item{justify-content:flex-start}.cards{grid-template-columns:1fr}.vehicle-img{height:200px}.steps{grid-template-columns:1fr}.cta-inner{align-items:start;flex-direction:column}.footer-top{flex-direction:column}section{padding:52px 0}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="logo" href="#"><span class="logo-mark">LP</span> LEILÃO <span>PRIME</span></a>
+  <nav><a href="#estoque">Estoque</a><a href="#como-funciona">Como funciona</a><a href="#contato">Contato</a><a class="nav-cta" href="#estoque">Ver ofertas ↗</a></nav>
+ </div>
+</header>
+<main>
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow"><span class="dot"></span> Oportunidades de leilão</div>
+   <h1>Seu próximo veículo.<br><em>Preço de oportunidade.</em></h1>
+   <p>Encontre carros e motos de leilão com valores abaixo da referência FIPE. Compare as ofertas, confira as condições e fale com nossa equipe antes de fechar negócio.</p>
+   <div class="hero-actions"><a class="btn btn-gold" href="#estoque">Explorar ofertas ↓</a><a class="btn btn-outline" href="#como-funciona">Como comprar</a></div>
+  </div>
+  <div class="hero-art">
+   <div class="hero-car">🚘</div>
+   <div class="float-card one"><strong>Até 30%*</strong><small>abaixo da FIPE</small></div>
+   <div class="float-card two"><strong>🏍️ + 🚗</strong><small>Carros e motos</small></div>
+  </div>
+ </div>
+</section>
+<div class="trust"><div class="wrap trust-grid">
+ <div class="trust-item"><span class="trust-icon">🔎</span> Ofertas para comparar</div>
+ <div class="trust-item"><span class="trust-icon">📋</span> Informações transparentes</div>
+ <div class="trust-item"><span class="trust-icon">🤝</span> Atendimento direto</div>
+</div></div>
+<section id="estoque">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow" style="color:#9b6b00">Seleção de ofertas</div><h2>Encontre sua oportunidade</h2><p>Explore veículos demonstrativos e consulte disponibilidade e condições.</p></div></div>
+  <div class="filters" role="group" aria-label="Filtrar veículos">
+   <button class="filter active" data-filter="todos">Todos</button><button class="filter" data-filter="carro">Carros</button><button class="filter" data-filter="moto">Motos</button><button class="filter" data-filter="oferta">Maior desconto</button>
+  </div>
+  <div class="search"><input id="search" type="search" placeholder="Buscar por marca ou modelo..." aria-label="Buscar veículo"><button class="btn btn-dark" id="searchBtn">Buscar</button></div>
+  <div class="cards" id="cards"></div>
+ </div>
+</section>
+<section class="how" id="como-funciona">
+ <div class="wrap">
+  <div class="section-head"><div><div class="eyebrow" style="color:#9b6b00">Compra com atenção</div><h2>Como funciona</h2><p>Antes de comprar um veículo de leilão, confira todos os detalhes.</p></div></div>
+  <div class="steps">
+   <article class="step"><div class="step-num">01</div><h3>Escolha o veículo</h3><p>Compare modelo, ano, valor de referência e preço anunciado.</p></article>
+   <article class="step"><div class="step-num">02</div><h3>Confira o edital</h3><p>Verifique origem, estado do veículo, taxas, documentação, restrições e regras do leilão.</p></article>
+   <article class="step"><div class="step-num">03</div><h3>Fale com a equipe</h3><p>Solicite fotos atuais, laudo, condições de pagamento e confirmação de disponibilidade.</p></article>
+  </div>
+ </div>
+</section>
+<section class="cta" id="contato"><div class="wrap cta-inner">
+ <div><h2>Achou sua próxima oportunidade?</h2><p>Chame nossa equipe e consulte as condições do veículo.</p></div>
+ <a class="btn btn-dark" id="contactBtn" href="#">Consultar pelo WhatsApp ↗</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <div class="footer-top">
+  <div><a class="logo" href="#"><span class="logo-mark">LP</span> LEILÃO <span>PRIME</span></a><p class="footer-about">Veículos de leilão e oportunidades para quem pesquisa com atenção. Consulte sempre a documentação, o edital e as condições antes de realizar qualquer pagamento.</p></div>
+  <div class="footer-links"><a href="#estoque">Estoque</a><a href="#como-funciona">Como funciona</a><a href="#contato">Contato</a></div>
+ </div>
+ <div class="fineprint">*Preços, descontos, veículos e percentuais exibidos neste modelo são ilustrativos e não representam ofertas reais. A tabela FIPE é uma referência média de mercado e não garante preço de venda. Veículos de leilão podem ter avarias, restrições, taxas e condições específicas. Confirme tudo diretamente com o vendedor e consulte o edital. Este site é um modelo demonstrativo; substitua os dados e configure seu WhatsApp antes de publicar.</div>
+</div></footer>
+<a class="wa-float" id="floatWhats" href="#" aria-label="WhatsApp">✆</a>
+<script>
+const WHATSAPP = ""; // Adicione seu WhatsApp com DDI e DDD, somente números, antes de publicar.
+const vehicles = [
+ {type:"carro",name:"Fiat Argo Drive 1.0",year:"2021",km:"52.000 km",price:48900,fipe:61500,emoji:"🚗",discount:20,tag:"Oportunidade"},
+ {type:"moto",name:"Honda CG 160 Fan",year:"2022",km:"18.000 km",price:11900,fipe:15900,emoji:"🏍️",discount:25,tag:"Boa oferta"},
+ {type:"carro",name:"Chevrolet Onix LT 1.0",year:"2020",km:"64.000 km",price:42900,fipe:56500,emoji:"🚙",discount:24,tag:"Destaque"},
+ {type:"moto",name:"Yamaha Fazer 250",year:"2021",km:"21.000 km",price:14900,fipe:18900,emoji:"🏍️",discount:21,tag:"Oportunidade"},
+ {type:"carro",name:"Volkswagen Gol 1.6",year:"2019",km:"71.000 km",price:35900,fipe:44900,emoji:"🚘",discount:20,tag:"Preço especial"},
+ {type:"moto",name:"Honda Biz 125",year:"2023",km:"9.000 km",price:10900,fipe:13900,emoji:"🛵",discount:22,tag:"Boa oferta"}
+];
+let currentFilter="todos";
+const money=n=>n.toLocaleString("pt-BR",{style:"currency",currency:"BRL",maximumFractionDigits:0});
+function whatsappLink(message){return WHATSAPP ? ("https://wa.me/"+WHATSAPP+"?text="+encodeURIComponent(message)) : "#contato"}
+function render(){
+ const q=document.getElementById("search").value.trim().toLowerCase();
+ let list=vehicles.filter(v=>(currentFilter==="todos"||(currentFilter==="oferta"?v.discount>=22:v.type===currentFilter))&&(v.name+" "+v.year+" "+v.type).toLowerCase().includes(q));
+ const cards=document.getElementById("cards");
+ if(!list.length){cards.innerHTML='<div class="empty">Nenhum veículo encontrado. Tente outra busca.</div>';return}
+ cards.innerHTML=list.map(v=>`<article class="vehicle">
+  <div class="vehicle-img"><span class="tag">${v.tag}</span><span class="type-tag">${v.type==="carro"?"CARRO":"MOTO"}</span>${v.emoji}</div>
+  <div class="vehicle-body"><h3 class="vehicle-title">${v.name}</h3><div class="vehicle-meta">${v.year} • ${v.km} • Exemplo demonstrativo</div>
+  <div class="price-row"><div><div class="price">${money(v.price)}</div><div class="fipe">FIPE ref.: ${money(v.fipe)}</div></div></div>
+  <div class="discount">${v.discount}% abaixo da FIPE*</div>
+  <a class="btn btn-dark" href="${whatsappLink("Olá! Tenho interesse no veículo demonstrativo "+v.name+". Pode informar disponibilidade e condições?")}" ${WHATSAPP ? 'target="_blank" rel="noopener"' : 'aria-disabled="true" title="Configure o WhatsApp antes de publicar"'}>${WHATSAPP ? "Consultar veículo ↗" : "WhatsApp não configurado"}</a>
+  </div></article>`).join("");
+}
+document.querySelectorAll(".filter").forEach(btn=>btn.addEventListener("click",()=>{document.querySelectorAll(".filter").forEach(b=>b.classList.remove("active"));btn.classList.add("active");currentFilter=btn.dataset.filter;render()}));
+document.getElementById("searchBtn").addEventListener("click",render);
+document.getElementById("search").addEventListener("input",render);
+const contactBtn=document.getElementById("contactBtn");
+contactBtn.href=whatsappLink("Olá! Quero consultar as ofertas de carros e motos.");
+if(!WHATSAPP){contactBtn.textContent="Configure o WhatsApp antes de publicar";contactBtn.setAttribute("aria-disabled","true");document.getElementById("floatWhats").hidden=true;}
+else{document.getElementById("floatWhats").href=whatsappLink("Olá! Quero informações sobre veículos de leilão.");}
+render();
+</script>
+</body>
+</html>
